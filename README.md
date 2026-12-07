@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <a href="https://thosangs.github.io/dibimbing_scraping/"><b>🌐 Live Site (GitHub Pages)</b></a> ·
+  <b>🌐 Live Site (GitHub Pages)</b> ·
   <a href="#running-each-step"><b>🪜 Step-by-Step Material</b></a> ·
   <a href="#setup-using-uv"><b>🚀 Quickstart</b></a>
 </p>
